@@ -1,0 +1,149 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f1ed;
+    color: #2b2b2b;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 50px;
+    min-height: 100vh;
+}
+
+h1 {
+    color: #8b2e1f;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #8b2e1f;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.45;
+}
+
+ul li,
+ol li {
+    margin-bottom: 12px;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+a {
+    color: #7a5a4f;
+    text-decoration: none;
+}
+
+/*spät na recepty*/
+
+.spat {
+    font-size: 12px;
+}
+
+/* úvod */
+
+.uvod {
+    margin-top: 40px;
+    margin-bottom: 5px;
+    border-bottom: 1px solid #d8d8d8;
+    padding-bottom: 50px;
+}
+
+.uvod-text {
+    display: inline-block;
+    vertical-align: top;
+    width: 45%;
+}
+
+.uvod-image {
+    display: inline-block;
+    vertical-align: top;
+    width: 45%;
+    text-align: center;
+    margin-left: 70px;
+}
+
+.uvod-image img {
+    width: 380px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+/* obsah*/
+
+.obsah {
+    margin-top: 35px;
+}
+
+.ingrediencie {
+    display: inline-block;
+    vertical-align: top;
+    width: 45%;
+}
+
+.postup {
+    display: inline-block;
+    vertical-align: top;
+    width: 45%;
+    margin-left: 80px;
+}
+
+/* index */
+
+.index-recepty {
+    text-align: left;
+}
+
+.jedlo {
+    display: inline-block;
+    vertical-align: top;
+    width: 190px;
+    background-color: #f0ebe5;
+    padding: 12px;
+    border-radius: 14px;
+    text-align: center;
+    margin-right: 25px;
+    margin-bottom: 40px;
+}
+
+.jedlo img {
+    width: 170px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.jedlo a {
+    display: inline-block;
+    margin-top: 12px;
+    font-size: 14px;
+    color: #8b2e1f;
+    font-weight: bold;
+}
+
+/* footer */
+
+footer {
+    text-align: left;
+    margin-top: 70px;
+    color: #7a5a4f;
+}
+
+footer p {
+    font-size: 10px;
+}
